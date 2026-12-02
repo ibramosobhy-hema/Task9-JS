@@ -1,0 +1,16 @@
+
+body{
+background-color: hsl(225, 100%, 97%);
+}
+#warning{
+cursor:no-drop;
+}
+form input{
+border: 1px solid rgba(0, 0, 0, 0.114);
+font-weight:500;
+transition: all .3s linear;
+}
+form input:nth-of-type(5):hover{
+cursor: pointer;
+background-color: hsl(208, 100%, 40%);
+}

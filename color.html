@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- fontawsome style  -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- bootstrap style  -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- css style  -->
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+  </head>
+  <body>
+
+    <div class="p-5">
+      <h1 id="demo">Hello World!</h1>
+
+      <button data-color="red" data-align="left" id="red">Red</button>
+      <button data-color="blue" data-align="center" id="blue">Blue</button>
+      <button data-color="green" data-align="right" id="green">Green</button>
+    </div>
+
+    <div class="container">
+      <div class="row">
+
+        <div class="md:col-12">
+          <h2 class="text-center p-5">Todo List</h2>
+        </div>
+
+        <div class="md:col-12 lg:col-10 mb-5">
+          <input
+            type="text"
+            name="todo"
+            placeholder="What to do ?... 🫡"
+            class="form-control p-3 w-75 m-auto fw-bold fs-lg todo"
+          />
+        </div>
+
+        <div class="md:col:3 lg:col-2 ">
+          <input type="submit" class="form-control m-auto w-75 bg-success p-3 fw-bold fs-md add" />
+        </div>
+    
+        <div class="md:col-12 text-center">
+           <ol class="addedTodo">
+           </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- fontawsome js  -->
+    <script src="js/all.min.js"></script>
+    <!-- bootstrap js  -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- main js  -->
+    <script src="js/color.js"></script>
+ 
+</body>
+</html>
